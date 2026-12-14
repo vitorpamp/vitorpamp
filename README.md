@@ -11,7 +11,7 @@
 
 | Projeto | O que é |
 |---|---|
-| [Estudos de caso: carga aérea](https://github.com/viitorzzo/estudos-de-caso-carga-aerea) | Três automações para a operação de carga, explicadas do problema ao resultado |
+| [Estudos de caso: carga aérea](https://github.com/vitorpamp/estudos-de-caso-carga-aerea) | Três automações para a operação de carga, explicadas do problema ao resultado |
 | GameHub *(subindo em breve)* | Portal com mais de 50 jogos no navegador, alguns online para até 5 jogadores |
 | Estúdio de vídeos com IA *(subindo em breve)* | Fábrica automática de vídeos curtos: roteiro, voz, animação e legendas |
 
