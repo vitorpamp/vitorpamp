@@ -1,6 +1,6 @@
 ## Olá, eu sou o Vitor 👋
 
-**Transformo problemas em ferramentas.** Trabalho com operações de carga aérea em Campinas (SP) e, quando vejo um processo repetitivo, crio uma ferramenta para resolver.
+**Soluciono problemas criando ferramentas.** Trabalho com operações de carga aérea em Campinas (SP) e, quando vejo um processo repetitivo, crio uma ferramenta para resolver.
 
 - ✈️ Hoje: operações de carga internacional, planejamento de carga dos voos e documentação de exportação
 - 🛠️ Por iniciativa própria, criei cerca de 10 automações para a rotina de cargas: conciliação de documentos de voo, checklists digitais e formulários integrados a planilhas
